@@ -1,0 +1,103 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-onest), ui-sans-serif, system-ui;
+  --font-heading: var(--font-unbounded), ui-sans-serif, system-ui;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+}
+
+/* Rishtan ceramic cobalt + saffron, on porcelain white */
+:root {
+  --radius: 0.75rem;
+  --background: oklch(0.985 0.004 250);
+  --foreground: oklch(0.22 0.03 260);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.22 0.03 260);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.03 260);
+  --primary: oklch(0.45 0.17 262);
+  --primary-foreground: oklch(0.985 0.004 250);
+  --secondary: oklch(0.95 0.015 255);
+  --secondary-foreground: oklch(0.3 0.08 262);
+  --muted: oklch(0.955 0.008 255);
+  --muted-foreground: oklch(0.5 0.025 260);
+  --accent: oklch(0.8 0.15 75);
+  --accent-foreground: oklch(0.25 0.05 60);
+  --destructive: oklch(0.58 0.22 27);
+  --success: oklch(0.58 0.14 155);
+  --border: oklch(0.91 0.012 255);
+  --input: oklch(0.89 0.014 255);
+  --ring: oklch(0.45 0.17 262);
+}
+
+.dark {
+  --background: oklch(0.18 0.025 262);
+  --foreground: oklch(0.96 0.006 250);
+  --card: oklch(0.22 0.03 262);
+  --card-foreground: oklch(0.96 0.006 250);
+  --popover: oklch(0.22 0.03 262);
+  --popover-foreground: oklch(0.96 0.006 250);
+  --primary: oklch(0.68 0.15 260);
+  --primary-foreground: oklch(0.16 0.03 262);
+  --secondary: oklch(0.27 0.04 262);
+  --secondary-foreground: oklch(0.92 0.02 255);
+  --muted: oklch(0.26 0.03 262);
+  --muted-foreground: oklch(0.72 0.025 255);
+  --accent: oklch(0.8 0.15 75);
+  --accent-foreground: oklch(0.22 0.05 60);
+  --destructive: oklch(0.68 0.19 25);
+  --success: oklch(0.7 0.14 155);
+  --border: oklch(0.32 0.035 262);
+  --input: oklch(0.34 0.035 262);
+  --ring: oklch(0.68 0.15 260);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  h1, h2, h3 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+/* Ikat-inspired stepped band used as the brand signature */
+.ikat-band {
+  background-image:
+    linear-gradient(135deg, var(--accent) 25%, transparent 25%),
+    linear-gradient(225deg, var(--accent) 25%, transparent 25%),
+    linear-gradient(315deg, var(--accent) 25%, transparent 25%),
+    linear-gradient(45deg, var(--accent) 25%, transparent 25%);
+  background-size: 16px 16px;
+  background-color: var(--primary);
+}
