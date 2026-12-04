@@ -1,0 +1,7 @@
+MARKETUZ PRODUCTION BUILD
+
+- render.yaml production paid plan va 1 GB persistent diskdan foydalanadi.
+- SEED_DEMO=0: demo foydalanuvchilar, test mahsulotlar, buyurtmalar va sharhlar yaratilmaydi.
+- Productionda ADMIN_EMAIL va kamida 12 belgili ADMIN_PASSWORD majburiy.
+- Baza va yuklangan rasmlar /app/data ichida saqlanadi.
+- Deploydan oldin Render narxini ko'rib chiqing: web service va persistent disk pullik.
